@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Document</title>
+<script>
+	function addValue(val){
+		 document.getElementById("t1").value +=val;
+}
+	function clearInput(){
+		document.getElementById("t1").value = "";
+}
+	function calculate(){
+		var input = document.getElementById("t1").value;
+                                    document.getElementById("t1").value = eval(input);
+}
+	function deleteChar(){
+		ducument.getElementById("t1").value;
+}
+</script>
+<style>
+	form{
+		height:400px;
+		width:400px;
+		box-shadow:0px 0px 40px orange;
+		background-color:black;
+
+	
+		color: orange;
+    		text-align: center;
+    		font-size: 32px;
+    		font-family: Verdana, Geneva, Tahoma, sans-serif;
+    		padding-top: 20px;
+		border-radius: 5% 5% 5% 5%;
+	}
+	input[type="text"] {
+    		height: 50px;
+    		width: 300px;
+   		font-size: 24px;
+    		margin-bottom: 10px;
+    		border-radius: 8px;
+    		text-align: right;
+    		padding-right: 10px;
+  	}
+	input[type="button"] {
+    		height: 40px;
+    		width: 50px;
+    		font-size: 15px;
+    		margin: 1px;
+    		border-radius: 10px;
+    		background-color: orange;
+    		color: black;
+    		border: none;
+    	
+  }
+	input[type="button"]:hover {
+    background-color:lightgreen;
+  }
+
+
+	
+</style>
+</head>
+<body>
+<center>
+	 <form>
+    <input type="text" id="t1" placeholder="0"><br>
+
+    <input type="button" value="1" onclick="addValue('1')">
+    <input type="button" value="2" onclick="addValue('2')">
+    <input type="button" value="3" onclick="addValue('3')">
+    <input type="button" value="C" onclick="clearInput()">
+    <input type="button" value="Del" onclick="deleteChar()">
+    <input type="button" value="=" onclick="calculate()"><br>
+
+    <input type="button" value="4" onclick="addValue('4')">
+    <input type="button" value="5" onclick="addValue('5')">
+    <input type="button" value="6" onclick="addValue('6')">
+    <input type="button" value="-" onclick="addValue('-')">
+    <input type="button" value="%" onclick="addValue('%')">
+    <input type="button" value="cos(" onclick="addValue('Math.cos(')"><br>
+
+    <input type="button" value="7" onclick="addValue('7')">
+    <input type="button" value="8" onclick="addValue('8')">
+    <input type="button" value="9" onclick="addValue('9')">
+    <input type="button" value="x" onclick="addValue('*')">
+    <input type="button" value="!" onclick="addValue('!')">
+    <input type="button" value="sin(" onclick="addValue('Math.sin(')"><br>
+
+    <input type="button" value="." onclick="addValue('.')">
+    <input type="button" value="0" onclick="addValue('0')">
+    <input type="button" value="," onclick="addValue(',')">
+    <input type="button" value="+" onclick="addValue('+')">
+    <input type="button" value="/" onclick="addValue('/')">
+    <input type="button" value="tan(" onclick="addValue('Math.tan(')"><br>
+
+    <input type="button" value="E" onclick="addValue(Math.E)">
+    <input type="button" value="Pi" onclick="addValue(Math.PI)">
+    <input type="button" value="(" onclick="addValue('(')">
+    <input type="button" value=")" onclick="addValue(')')">
+    <input type="button" value="sqrt(" onclick="addValue('Math.sqrt(')">
+    <input type="button" value="log(" onclick="addValue('Math.log(')"><br>
+
+   <input type="button" value="ln2" onclick="addValue('Math.ln2(')">
+  <input type="button" value="Log10" onclick="addValue('Math.log10(')">	
+ <input type="button" value="abs" onclick="addValue('Math.abs(')">
+	<input type="button" value="cbrt" onclick="addValue('Math.cbrt(')">
+	<input type="button" value="pow" onclick="addValue('Math.pow(')">
+	<input type="button" value="exp" onclick="addValue('Math.exp(')">
+	
+  </form>
+
+</center>
+</body>
+</html>
